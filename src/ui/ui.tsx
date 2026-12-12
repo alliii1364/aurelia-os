@@ -130,7 +130,7 @@ export const Photo = ({ src, alt = '', className, reveal, zoom, tone = 0, style,
   }
   return (
     // Only reveal photos need an in-view observer; plain ones skip it (fewer intersection checks per scroll frame).
-    <div ref={reveal ? ref : undefined} className={cn('group relative overflow-hidden bg-gradient-to-br', gradients[tone % 3], className)} style={style}>
+    <div ref={reveal ? ref : undefined} className={cn('group overflow-hidden bg-gradient-to-br', !className?.includes('absolute') && 'relative', gradients[tone % 3], className)} style={style}>
       {!err && (reveal ? (
         <motion.img
           {...common}

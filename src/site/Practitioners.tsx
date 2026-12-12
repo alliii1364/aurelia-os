@@ -84,7 +84,7 @@ export function PractitionerDetail() {
       <section className="py-24">
         <Container>
           <h2 className="mb-10 font-display text-[40px] text-ink">Treatments with {p.name.split(' ')[p.name.startsWith('Dr') ? 2 : 0]}</h2>
-          <div className="grid gap-6 md:grid-cols-3">{treatments.map((t, i) => <TreatmentCard key={t.id} t={t} index={i} />)}</div>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{treatments.map((t, i) => <TreatmentCard key={t.id} t={t} index={i} />)}</div>
           {reviews.length > 0 && (
             <div className="mt-20 grid gap-6 md:grid-cols-2">
               {reviews.map((r) => (

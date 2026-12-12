@@ -95,8 +95,8 @@ export default function Home() {
           <Container>
             <SectionHeading eyebrow="Signature treatments" title={<>Precise care,<br /><em className="text-stone-500">beautifully</em> understated.</>} sub="Every treatment begins with listening. We plan around your anatomy, your lifestyle and the result you want to see in the mirror."
               action={<Link to="/treatments" className="group flex items-center gap-2 border-b border-ink/20 pb-1 text-sm text-ink hover:border-ink">View all treatments <ArrowRight size={14} className="transition-transform duration-500 group-hover:translate-x-1" /></Link>} />
-            <div className="grid gap-x-6 gap-y-12 md:grid-cols-3">
-              {featured.map((t, i) => <TreatmentCard key={t.id} t={t} index={i} tall={i === 1} />)}
+            <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+              {featured.map((t, i) => <TreatmentCard key={t.id} t={t} index={i} />)}
             </div>
           </Container>
         </section>

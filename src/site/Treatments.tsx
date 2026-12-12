@@ -218,7 +218,7 @@ export function TreatmentDetail() {
         <section className="pb-12">
           <Container>
             <h2 className="mb-10 font-display text-[40px] text-ink">Often paired with</h2>
-            <div className="grid gap-6 md:grid-cols-3">{related.map((r, i) => <TreatmentCard key={r.id} t={r} index={i} />)}</div>
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{related.map((r, i) => <TreatmentCard key={r.id} t={r} index={i} />)}</div>
           </Container>
         </section>
       )}
